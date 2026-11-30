@@ -38,6 +38,10 @@ The selected audio features are danceability, energy, loudness, speechiness, aco
 
 Both techniques are used to explore the structure of the audio feature space.
 
+![t-SNE projection](image_2.jpeg)
+
+*Figure 1. t-SNE projection of the audio feature space.*
+
 ### Probabilistic Modeling
 
 Gaussian Mixture Models are fitted using the Expectation-Maximization algorithm.
@@ -80,6 +84,10 @@ To reduce data leakage, the dataset is split by track identifier before standard
 | Gaussian Naive Bayes | 11.71% |
 
 Random Forest achieves the highest test accuracy among the five models in the main comparison.
+
+![Classification results](image_!.jpeg)
+
+*Figure 2. Test accuracy comparison across supervised learning models.*
 
 The results illustrate the difficulty of distinguishing 114 musical genres using only nine audio features.
 
